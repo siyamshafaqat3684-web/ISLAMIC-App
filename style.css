@@ -1,0 +1,64 @@
+body{
+  margin:0;
+  padding:0;
+  background:#0f172a;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+}
+
+h1{
+  margin-top:60px;
+  color:#22c55e;
+  font-size:34px;
+}
+
+p{
+  font-size:18px;
+}
+
+button{
+  margin-top:20px;
+  padding:15px 35px;
+  font-size:18px;
+  border:none;
+  border-radius:12px;
+  background:#16a34a;
+  color:white;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISLAMIC App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>🕌 ISLAMIC App</h1>
+
+  <p>Welcome to ISLAMIC App</p>
+
+  <button onclick="startApp()">Start</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>.header{
+  background:#15803d;
+  padding:25px;
+  border-bottom-left-radius:20px;
+  border-bottom-right-radius:20px;
+}
+
+.header h1{
+  margin:0;
+  color:white;
+}
+
+.header p{
+  margin-top:8px;
+  color:#d1fae5;
+}
